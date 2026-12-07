@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sin Amor · Canción de @el_letrista</title>
+<meta name="description" content="Sin Amor — canción inspirada en 1 Corintios 13:1-7. Escucha y lee la letra.">
+<meta property="og:title" content="Sin Amor · @el_letrista">
+<meta property="og:description" content="Canción inspirada en 1 Corintios 13:1-7. Escúchala y lee la letra.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --coral:#ff6b5b; --sun:#ffc857; --mint:#4ad8b0; --sky:#5b8def; --plum:#7a4bd6;
+    --ink:#1d1a2e; --paper:#fffaf3; --muted:#6b6780;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Outfit',system-ui,sans-serif;color:var(--ink);background:var(--paper);
+    line-height:1.6;overflow-x:hidden;
+  }
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;min-height:92vh;display:grid;place-items:center;text-align:center;
+    padding:5rem 1.5rem 7rem;color:#fff;
+    background:linear-gradient(135deg,var(--coral) 0%,#ff8f5b 35%,var(--plum) 100%);
+    overflow:hidden;
+  }
+  .blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;animation:float 14s ease-in-out infinite}
+  .b1{width:340px;height:340px;background:var(--sun);top:-90px;left:-80px}
+  .b2{width:260px;height:260px;background:var(--mint);bottom:40px;right:-70px;animation-delay:-4s}
+  .b3{width:180px;height:180px;background:var(--sky);top:30%;right:12%;animation-delay:-8s}
+  .b4{width:120px;height:120px;background:#fff;opacity:.18;bottom:18%;left:10%;animation-delay:-2s}
+  @keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(18px,-26px) scale(1.08)}}
+  .hero-inner{position:relative;z-index:2;max-width:760px}
+  .tag{
+    display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;
+    padding:.45rem 1.1rem;border:1.5px solid rgba(255,255,255,.7);border-radius:999px;
+    backdrop-filter:blur(6px);background:rgba(255,255,255,.12);margin-bottom:1.6rem;
+  }
+  h1{
+    font-family:'Fraunces',serif;font-weight:800;font-size:clamp(3.6rem,13vw,8.5rem);
+    line-height:.95;letter-spacing:-.02em;text-shadow:0 8px 40px rgba(29,26,46,.25);
+  }
+  h1 em{font-style:italic;font-weight:600;color:var(--sun)}
+  .sub{margin-top:1.4rem;font-size:clamp(1rem,2.4vw,1.25rem);font-weight:300;opacity:.95}
+  .cta{
+    display:inline-flex;align-items:center;gap:.6rem;margin-top:2.2rem;
+    background:#fff;color:var(--ink);font-weight:600;text-decoration:none;
+    padding:.95rem 1.8rem;border-radius:999px;box-shadow:0 14px 34px rgba(29,26,46,.28);
+    transition:transform .25s,box-shadow .25s;
+  }
+  .cta:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 20px 40px rgba(29,26,46,.34)}
+  .wave{position:absolute;bottom:-1px;left:0;width:100%;height:90px;z-index:3}
+
+  /* ---------- SECTIONS ---------- */
+  main{max-width:880px;margin:0 auto;padding:0 1.4rem}
+  section{padding:4.5rem 0 1rem}
+  .kicker{
+    font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--coral);
+    display:flex;align-items:center;gap:.8rem;margin-bottom:.6rem;
+  }
+  .kicker::after{content:"";height:2px;width:52px;background:linear-gradient(90deg,var(--coral),var(--sun));border-radius:2px}
+  h2{font-family:'Fraunces',serif;font-weight:800;font-size:clamp(1.9rem,5vw,2.8rem);line-height:1.1;margin-bottom:1.6rem}
+
+  /* player */
+  .player{
+    background:#fff;border-radius:28px;padding:1.2rem;
+    box-shadow:0 24px 60px rgba(122,75,214,.18),0 0 0 1px rgba(29,26,46,.05);
+    position:relative;
+  }
+  .player::before{
+    content:"";position:absolute;inset:-3px;border-radius:30px;z-index:-1;
+    background:linear-gradient(120deg,var(--coral),var(--sun),var(--mint),var(--sky),var(--plum));
+    opacity:.6;filter:blur(14px);
+  }
+  .player iframe{width:100%;height:80px;border:0;border-radius:18px;background:#f3eee6;display:block}
+  .player p{font-size:.88rem;color:var(--muted);margin:.8rem .4rem .2rem}
+  .player a{color:var(--plum);font-weight:500}
+
+  /* verse banner */
+  .verse{
+    margin-top:2rem;padding:1.6rem 1.8rem;border-radius:22px;
+    background:linear-gradient(135deg,#fff3dc,#ffe9e4);border-left:6px solid var(--coral);
+    font-family:'Fraunces',serif;font-style:italic;font-size:1.2rem;font-weight:500;
+  }
+  .verse small{display:block;margin-top:.5rem;font-family:'Outfit',sans-serif;font-style:normal;
+    font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500}
+
+  /* lyrics */
+  .lyrics{display:grid;gap:1.4rem}
+  .stanza{
+    background:#fff;border-radius:24px;padding:1.6rem 1.8rem 1.5rem;position:relative;
+    box-shadow:0 10px 30px rgba(29,26,46,.07);border:1px solid rgba(29,26,46,.05);
+    transition:transform .3s,box-shadow .3s;
+  }
+  .stanza:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(29,26,46,.12)}
+  .label{
+    display:inline-block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;
+    padding:.3rem .85rem;border-radius:999px;margin-bottom:.9rem;color:#fff;
+  }
+  .stanza p{font-size:1.08rem;padding:.12rem 0}
+  .verso .label{background:var(--sky)}
+  .coro{background:linear-gradient(135deg,var(--coral),#ff8f5b);color:#fff;border:none}
+  .coro .label{background:rgba(255,255,255,.25)}
+  .coro p{font-family:'Fraunces',serif;font-size:1.22rem;font-weight:600}
+  .puente{background:linear-gradient(135deg,var(--plum),var(--sky));color:#fff;border:none}
+  .puente .label{background:rgba(255,255,255,.25)}
+  .puente p{font-family:'Fraunces',serif;font-style:italic;font-size:1.2rem}
+  .stanza.verso p strong{color:var(--coral);font-weight:600}
+
+  /* registry */
+  .registry{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem;
+    background:var(--ink);color:#fff;border-radius:26px;padding:1.8rem 2rem;
+  }
+  .registry h3{font-family:'Fraunces',serif;font-size:1.4rem}
+  .registry p{font-weight:300;opacity:.8;font-size:.95rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;font-weight:600;
+    background:linear-gradient(120deg,var(--sun),var(--coral));color:var(--ink);
+    padding:.85rem 1.5rem;border-radius:999px;transition:transform .25s;
+  }
+  .btn:hover{transform:translateY(-3px) scale(1.04)}
+
+  /* ---------- CONTACT ---------- */
+  footer{
+    margin-top:5rem;padding:4rem 1.4rem 3rem;text-align:center;color:#fff;position:relative;
+    background:linear-gradient(135deg,var(--plum) 0%,var(--sky) 60%,var(--mint) 100%);
+  }
+  footer h2{margin-bottom:.4rem}
+  footer p.lead{font-weight:300;opacity:.92;margin-bottom:2rem}
+  .contacts{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center}
+  .chip{
+    display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;color:var(--ink);background:#fff;
+    padding:.8rem 1.5rem .8rem .8rem;border-radius:999px;font-weight:600;font-size:1.05rem;
+    box-shadow:0 14px 34px rgba(29,26,46,.25);transition:transform .25s;
+  }
+  .chip:hover{transform:translateY(-4px) scale(1.04)}
+  .ico{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:none}
+  .ico svg{width:24px;height:24px}.ico.tel svg{fill:#fff}
+  .ico.ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
+  .ico.tel{background:linear-gradient(135deg,var(--mint),#1fa97f)}
+  .copy{margin-top:2.4rem;font-size:.82rem;opacity:.8}
+
+  @media(max-width:560px){
+    .stanza{padding:1.3rem 1.3rem 1.2rem}
+    .registry{padding:1.5rem}
+  }
+  @media(prefers-reduced-motion:reduce){.blob{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+  <div class="hero-inner">
+    <span class="tag">Nueva canción</span>
+    <h1>Sin <em>Amor</em></h1>
+    <p class="sub">Inspirada en 1 Corintios 13:1-7</p>
+    <a class="cta" href="#escuchar">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      Escuchar ahora
+    </a>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="#fffaf3" d="M0,50 C240,100 480,0 720,40 C960,80 1200,10 1440,50 L1440,90 L0,90 Z"/></svg>
+</header>
+
+<main>
+  <section id="escuchar">
+    <div class="kicker">Audio</div>
+    <h2>Dale al play</h2>
+    <div class="player">
+      <iframe src="https://drive.google.com/file/d/1Q6aPKG3hn_AJ7WFeGZ6G2Dc29hAz8sFq/preview" allow="autoplay" title="Sin Amor - audio"></iframe>
+      <p>¿No se reproduce? <a href="https://drive.google.com/file/d/1Q6aPKG3hn_AJ7WFeGZ6G2Dc29hAz8sFq/view?usp=sharing" target="_blank" rel="noopener">Ábrelo en Google Drive</a>.</p>
+    </div>
+    <div class="verse">
+      El amor es sufrido, es benigno… todo lo sufre, todo lo cree, todo lo espera, todo lo soporta.
+      <small>1 Corintios 13</small>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Letra</div>
+    <h2>Sin amor, nada soy</h2>
+    <div class="lyrics">
+
+      <div class="stanza verso">
+        <span class="label">Estrofa I</span>
+        <p>Si yo hablase lenguas extrañas y no tengo amor</p>
+        <p>Si tuviese don de profecía y no tengo amor</p>
+        <p>Si tuviese toda la fe, y no tengo amor</p>
+        <p>Si entregase mi cuerpo para ser quemado, y no tengo amor</p>
+        <p><strong>De nada me sirve</strong></p>
+      </div>
+
+      <div class="stanza coro">
+        <span class="label">Coro</span>
+        <p>El amor es benigno, es sufrido</p>
+        <p>No se envanece, no hace nada indebido</p>
+        <p>No busca lo suyo</p>
+        <p>No se irrita, no guarda rencor</p>
+        <p>Todo lo da</p>
+      </div>
+
+      <div class="stanza verso">
+        <span class="label">Estrofa II</span>
+        <p>Si repartiese todos mis bienes y no tengo amor</p>
+        <p>Si entendiese toda ciencia y misterios y no tengo amor</p>
+        <p>Si mi fe moviera los montes y no tengo amor</p>
+        <p>Haga lo que haga, pero sin amor</p>
+        <p><strong>Sería metal que resuena</strong></p>
+      </div>
+
+      <div class="stanza puente">
+        <span class="label">Puente</span>
+        <p>El amor si es amor, no deja de ser</p>
+        <p>Todo lo sufre, todo lo da</p>
+        <p>Todo lo espera</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="registry">
+      <div>
+        <h3>Registro de la obra</h3>
+        <p>Consulta el documento de registro de esta canción.</p>
+      </div>
+      <a class="btn" href="https://drive.google.com/file/d/1rh7v7ksP5R-Q0Z4QFf4PGN4oDUA_bDS5/view?usp=sharing" target="_blank" rel="noopener">
+        Ver registro
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <h2>Hablemos</h2>
+  <p class="lead">Síguenos o escríbeme para cualquier consulta.</p>
+  <div class="contacts">
+    <a class="chip" href="https://www.instagram.com/el_letrista" target="_blank" rel="noopener">
+      <span class="ico ig">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="fill:none"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg>
+      </span>
+      @el_letrista
+    </a>
+    <a class="chip" href="tel:+34603514091">
+      <span class="ico tel">
+        <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.100 15.100 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.25 11.400 11.400 0 0 0 3.600.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.250.2 2.450.57 3.600a1 1 0 0 1-.25 1z"/></svg>
+      </span>
+      +34 603 51 40 91
+    </a>
+  </div>
+  <p class="copy">© Sin Amor · Letra y música de @el_letrista</p>
+</footer>
+
+</body>
+</html>
